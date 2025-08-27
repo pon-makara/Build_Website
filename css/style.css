@@ -32,7 +32,7 @@
     }
 
     .papa {
-      font-size: 30px;
+      font-size: 25px;
       display: flex;
       align-items: end;
     }
@@ -69,6 +69,11 @@
       padding-left: 60px;
     }
 
+    /* .naa{
+      display: flex;
+      justify-content: center;
+    } */
+
     .country {
       color: #ff9929;
       font-weight: bold;
@@ -80,9 +85,11 @@
 
     .description {
       font-size: 18px;
-      max-width: 800px;
-      margin: 20px auto 0;
+      /* max-width: 800px; */
+      margin: 20px 0 0;
       line-height: 1.6;
+      display: flex;
+      justify-content: center;
     }
 
     .highlight-blue {
@@ -119,10 +126,15 @@
 
     .csr-container {
       display: flex;
+      /* background-color: #007BFF; */
+
+    }
+
+    .mom {
+      /* background-color: #007BFF; */
+      display: flex;
       justify-content: center;
-      flex-wrap: wrap;
-      margin: 30px 0;
-      gap: 90px;
+      gap: 100px;
     }
 
     .csr-card {
@@ -157,17 +169,9 @@
       font-size: 40px;
     }
 
-    .csr-card environment,
-    h5 {
+    .infos {
       display: flex;
       justify-content: center;
-      color: white;
-    }
-
-    .icon-circle {
-      transform: translateY(-7px);
-      transition: .5s;
-
     }
 
     .csr-container img {
@@ -179,6 +183,13 @@
       font-size: 20px;
       font-weight: bold;
       margin-bottom: 20px;
+    }
+
+    .food-images {
+      display: flex;
+      padding: 40px;
+      margin-left: 30px;
+      gap: 90px;
     }
 
     /* .description.span{
@@ -224,6 +235,7 @@
     }
 
     table {
+
       width: 90%;
       border-collapse: collapse;
       margin-top: 100px;
@@ -246,17 +258,18 @@
 
     }
 
-    /* th {
-            background-color: #f0f0f0;
-        } */
-    .food-images {
+    /* 
+  .food-images {
+    display: flex;
+    justify-content: center;
+
+    } */
+
+    .canteen-section,
+    h1 {
+      margin-top: 50px;
       display: flex;
       justify-content: center;
-      gap: 100px;
-      margin-top: 80px;
-      padding: 50px;
-
-      /* height: 50px; */
     }
 
     .canteen-section.span {
@@ -271,10 +284,21 @@
     }
 
     .food-images img {
-      width: 400px;
+      /* display: flex;
+   justify-content: space-between; */
+      width: 300px;
       height: 200px;
+      /* display: grid;
+      grid-template-rows: 1fr 1fr 1fr 1fr; */
       border-radius: 20px;
       border: 1px solid white;
+    }
+
+    .information {
+      /* padding: 50px; */
+      display: flex;
+      justify-content: center;
+      margin-top: 40px;
     }
 
     .food-images img:hover {
@@ -307,6 +331,13 @@
       border: 1px solid #000;
       padding: 10px;
       margin-bottom: 20px;
+    }
+
+    .sportss {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 50px;
+
     }
 
     .cards-container {
@@ -358,6 +389,12 @@
       justify-content: center;
       color: #ff9929;
       margin-top: 40px;
+    }
+
+    .nas {
+      display: flex;
+      justify-content: center;
+      margin-top: 50px;
     }
 
     .cardss {
@@ -584,13 +621,12 @@
 
     }
 
-    @media(max-width:890px) and (min-width:800px) {
+    @media(max-width:890px) and (min-width:700px) {
       .header {
         background-repeat: no-repeat;
         background-size: cover;
         background-image: url(../img/Country-banner1.png);
         height: 30vh;
-        /* width: 20px; */
       }
 
       .text {
@@ -598,6 +634,12 @@
         /* display: flex; */
         align-items: end;
         margin-top: 55px;
+      }
+
+      .information {
+        font-size: large;
+        margin-left: 40px;
+
       }
 
       .papa {
@@ -609,6 +651,18 @@
         font-size: 30px;
       }
 
+      /* .icon-circle {
+      width: 100px;
+      height: 100px;
+      border: 2px solid white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 40px;
+    } */
+
       .naa {
         margin-left: 30px;
       }
@@ -618,32 +672,103 @@
         justify-content: space-around;
       }
 
-      .food-imges.img {
-        display: flex;
-        align-items: end;
+      .mom {
+        gap: 20px;
 
 
       }
 
-      table {
-        max-width: 800px;
-        margin-left: 40px;
+      .sportss {
+        display: flex;
+        justify-content: center;
+        margin-left: 20px;
+      }
+
+      h3 {
+        color: white;
+      }
+
+      .infos {
+        display: flex;
+        justify-content: center;
+        font-size: small;
+        margin-bottom: 20px;
+        color: rgb(35, 33, 33);
+      }
+
+      .naa {
+        display: flex;
+        justify-content: center;
       }
 
       .cardss {
+        width: 90%;
+      }
+
+      .cardss-text {
+        margin-top: 20px;
+        color: rgb(59, 56, 56);
+      }
+
+      .navbar {
+        height: 90px;
+      }
+
+      .nav-links {
+        margin-right: 20px;
+      }
+
+      .nas {
         display: flex;
-        flex-direction: column;
+        justify-content: center;
+        margin-left: 40px;
       }
 
-      .footer {
-        /* width: 50px; */
-
-        /* display: flex;
-       flex-wrap: wrap; */
+      .card {
+        margin-top: 40px;
       }
+
+      .food-images {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      table {
+        margin-left: 40px;
+      }
+
+      .main {
+        display: grid;
+        grid-template-columns: 1fr;
+
+      }
+        .mom {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px;
+
+      }
+      .tourism{
+        width: 180px;
+        padding: 10px;
+      }
+      .health{
+        width: 180px;
+      }
+      .education{
+        width: 180px;
+      }
+      .environment{
+        width: 180px;
+      }
+      h3{
+        color: white;
+      }
+
     }
 
-    @media(max-width:480px) and (min-width:428px) {
+    @media(max-width:600px) and (min-width:300px) {
       .header {
         background-repeat: no-repeat;
         background-size: cover;
@@ -652,6 +777,14 @@
 
         /* width: 20px; */
 
+      }
+
+      .naa {
+        display: flex;
+        justify-content: center;
+        margin-left: 25px;
+        height: 100%;
+        font-size: 20px;
       }
 
       .text {
@@ -670,13 +803,17 @@
         font-size: 35px;
       }
 
-      .csr-container {
-        width: 100%;
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 0px;
-        margin-left: 100px;
+      /* .csr-container {
+       
+        
+       
+       
         gap: 80px;
+      } */
+
+      .information {
+        font-size: 20px;
+        padding: 40px;
       }
 
       .food-images img {
@@ -684,48 +821,95 @@
 
       }
 
+      .sportss {
+        padding: 40px;
+      }
+
+      .nas {
+        padding: 40px;
+      }
+
       .food-images {
         display: flex;
         justify-content: center;
-        gap:30px;
+        gap: 30px;
         margin-top: 80px;
         padding: none;
 
         /* height: 50px; */
       }
-       table {
-      width: 90%;
-      border-collapse: collapse;
-      margin-top: 80px;
-      width: 830px;
-    }
+
+      table {
+        width: 90%;
+        border-collapse: collapse;
+        margin-top: 80px;
+        width: 830px;
+      }
+
       .cards-container {
-      /* display: flex; */
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      margin-left: 120px;
-      
+        /* display: flex; */
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        margin-left: 120px;
 
-      /* justify-content: center; */
-      /* flex-wrap: wrap; */
-      /* gap: 50px; */
-      /* justify-content: space-around; */
-    }
-    .card{
-      margin-top: 50px;
-    
 
-    }
+        /* justify-content: center; */
+        /* flex-wrap: wrap; */
+        /* gap: 50px; */
+        /* justify-content: space-around; */
+      }
+
+      .card {
+        margin-top: 50px;
+
+
+      }
+
+      .cardss {
+        width: 90%;
+      }
+
+      .info {
+        display: none;
+      }
+
+      form {
+        width: 200%;
+        margin-left: 200px;
+      }
+
+      /* .csr-card {
+      width: 0px;
+      padding: 30px;
+      margin: 10px;
+      background-color: #a12222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    } */
+      .mom {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px;
+
+      }
+      .tourism{
+        width: 180px;
+        padding: 10px;
+      }
+      .health{
+        width: 180px;
+      }
+      .education{
+        width: 180px;
+      }
+      .environment{
+        width: 180px;
+      }
+      h3{
+        color: white;
+      }
+
     
-    .cardss{
-      width: 90%;
     }
-    .info{
-    display: none;
-    }
-  form{
-    width: 200%;
-    margin-left: 200px;
-  }
-  }
- 
